@@ -10,7 +10,7 @@ from zipfile import ZipFile
 from logging import getLogger
 
 from tktkt.util.iterables import streamProgress
-from tktkt.preparation.mappers import FilterDiacritics
+from tktkt.preprocessors.mappers import FilterDiacritics
 
 logger = getLogger(__name__)
 

@@ -1,4 +1,4 @@
-from tktkt.preparation.mappers import MorphoChallengeCapitals
+from tktkt.preprocessors.mappers import MorphoChallengeCapitals
 from ..interfaces.morphologies import WordDecomposition
 
 
